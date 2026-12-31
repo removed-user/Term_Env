@@ -1,0 +1,1 @@
+stty makes a tcsetattr()
