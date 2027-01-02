@@ -1,4 +1,4 @@
-[submodule "shells"]
-    path = shells
+[submodule "shell_configs"]
+    path = shell_configs
     url = https://github.com/removed-user/shell-env
     branch = main
